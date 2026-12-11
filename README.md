@@ -48,3 +48,7 @@ I occasionally do things besides just mods, too:
 
 - [New Player FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=2549815780) - a FAQ offering non-prescriptive explanations and tips, geared towards new players
 - [RNG FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=3457514549) - a FAQ offering some clarity around the RNG mechanics in the game
+
+---
+
+Note that, unless otherwise specified, all repositories are under "No License" licensing (as with any other license-less repository on Github). "No License" is different from "Unlicensed", a quick search will go a long way if you're unfamiliar.
